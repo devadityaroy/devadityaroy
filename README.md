@@ -1,183 +1,157 @@
-<div align="center">
+<p align="center">
+  <img src="assets/banner.svg" alt="Devaditya Roy — Software Engineer, AI & Automation, Photography" width="100%"/>
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=280&section=header&text=Aditya%20Roy&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Code%20%7C%20Capture%20%7C%20Create&descAlignY=55&descSize=20" width="100%"/>
+<p align="center">
+  <a href="#featured-projects">Projects</a> ·
+  <a href="#tech-ecosystem">Stack</a> ·
+  <a href="#github-activity">Activity</a> ·
+  <a href="#behind-the-lens">Photography</a> ·
+  <a href="#connect">Connect</a>
+</p>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&multiline=true&repeat=true&width=800&height=100&lines=%3E+building+things+that+ship;%3E+lost+in+Salesforce+%2B+Agentforce+right+now;%3E+training+models+by+day%2C+chasing+light+by+night;%3E+welcome+to+the+terminal+of+devadityaroy" alt="Typing SVG" />
-</a>
+Devaditya builds software for a living and photographs the world on the side — both come down to the same instinct: notice what matters, cut what doesn't, and ship the frame. He's a System Engineer at TCS, six months into a professional Salesforce platform engineering role, spending most hours outside of it going deeper into full-stack development, generative AI, and automation.
 
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=devadityaroy&label=PROFILE%20VIEWS&color=8b5cf6&style=for-the-badge" alt="Profile views"/>
-<img src="https://img.shields.io/github/followers/devadityaroy?label=FOLLOWERS&style=for-the-badge&color=8b5cf6" alt="Followers"/>
-<img src="https://img.shields.io/badge/STATUS-SHIPPING-00ff9f?style=for-the-badge&labelColor=0f0c29" alt="Status"/>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-### `whoami`
-
-</div>
+## Currently
 
 ```yaml
-name: Devaditya Roy
-role: Software Engineer
-currently_exploring:
-  - Salesforce (Apex · LWC · Flow · Agentforce)
-  - Applied AI (LLMs · agents · RAG)
-obsessions:
-  - clean, obsessive commit history
-  - photography — chasing light in unreasonable places
-  - shipping small things that work over big things that don't
-philosophy: "ship it, then make it beautiful"
+role        : System Engineer @ Tata Consultancy Services
+project     : Salesforce platform engineering — Woolworths
+background  : .NET (TCS foundation) → Apex, SOQL, Flows, Async Apex
+experience  : ~6 months professional · B.Tech, IT & Computer Science
+exploring   : Generative AI · LLM automation (n8n) · applied NLP
+also        : Photography
 ```
 
-<br/>
+<p align="center"><img src="assets/divider.svg" width="100%" height="8" alt=""/></p>
 
-## ⚡ tech stack
+## What I Build
 
-<div align="center">
+**Enterprise systems** — Salesforce platform engineering: Apex, Flows, SOQL, and the security architecture that holds it together.
 
-**Languages**
+**Full-stack products** — React front ends over Node/Express APIs, backed by MongoDB or PostgreSQL, containerized and shipped.
 
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Apex-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white"/>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+**Applied AI** — automation pipelines and NLP experiments with Hugging Face, n8n, and AI-assisted development.
 
-**Salesforce**
+**Cross-platform experiments** — React Native, Kotlin, and the occasional Unity build when an idea needs a screen it doesn't have yet.
 
-<img src="https://img.shields.io/badge/Salesforce-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white"/>
-<img src="https://img.shields.io/badge/Lightning_Web_Components-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white"/>
-<img src="https://img.shields.io/badge/Agentforce-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white"/>
-<img src="https://img.shields.io/badge/Flow_Builder-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white"/>
+<p align="center"><img src="assets/divider.svg" width="100%" height="8" alt=""/></p>
 
-**AI / ML**
+## Featured Projects
 
-<img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/Anthropic_Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white"/>
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
+<!--
+  EDIT ME — replace every [BRACKETED] placeholder with a real project.
+  Lead with your strongest / most technically interesting repo in the flagship slot below.
+  Keep each description to 2-3 sentences: what it does, what's technically interesting about
+  it — not a feature list. Two strong projects beat three thin ones, so delete a card entirely
+  if you don't have a third ready.
+-->
 
-**Tools & Infra**
+<table width="100%">
+<tr><td>
 
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white"/>
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
-<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
+### [FLAGSHIP_PROJECT_NAME]
+**[One-line problem statement — what this exists to solve.]**
 
-**Behind the lens**
+[2-3 sentences: what it does, and what's technically interesting about how it's built — an architectural decision, a constraint you worked around, a system you integrated.]
 
-<img src="https://img.shields.io/badge/Lightroom-31A8FF?style=for-the-badge&logo=adobelightroom&logoColor=white"/>
-<img src="https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white"/>
+`[Tech]` `[Tech]` `[Tech]` `[Tech]`
 
-</div>
+[View Repository →]([FLAGSHIP_REPO_URL]) &nbsp;·&nbsp; [Live Demo →]([FLAGSHIP_DEMO_URL])
 
-<br/>
+</td></tr>
+</table>
 
-## 📊 the numbers
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
 
-<div align="center">
+### [PROJECT_TWO_NAME]
+[One to two sentences on what it does and why it's worth a look.]
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=devadityaroy&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=A78BFA&icon_color=8b5cf6&text_color=c9d1d9&count_private=true"/>
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=devadityaroy&theme=tokyonight&hide_border=true&background=0f0c29&stroke=A78BFA&ring=8b5cf6&fire=8b5cf6&currStreakLabel=A78BFA"/>
+`[Tech]` `[Tech]` `[Tech]`
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=devadityaroy&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=A78BFA&text_color=c9d1d9&langs_count=10"/>
+[Repository →]([PROJECT_TWO_REPO_URL])
 
-</div>
+</td>
+<td width="50%" valign="top">
 
-<div align="center">
+### [PROJECT_THREE_NAME]
+[One to two sentences on what it does and why it's worth a look.]
 
-### 📈 the grind, visualized
+`[Tech]` `[Tech]` `[Tech]`
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=devadityaroy&theme=tokyo-night&hide_border=true&bg_color=0f0c29&color=A78BFA&line=8b5cf6&point=ffffff" width="95%"/>
+[Repository →]([PROJECT_THREE_REPO_URL])
 
-</div>
+</td>
+</tr>
+</table>
 
-<br/>
+<p align="center"><sub>More in the <a href="https://github.com/devadityaroy?tab=repositories">full repository list →</a></sub></p>
 
-## 🏆 trophy case
+<p align="center"><img src="assets/divider.svg" width="100%" height="8" alt=""/></p>
 
-<div align="center">
+## Tech Ecosystem
 
-<img src="https://github-profile-trophy.vercel.app/?username=devadityaroy&theme=tokyonight&no-frame=true&no-bg=true&margin-w=15&row=1&column=7"/>
+```javascript
+const stack = {
+  languages  : ["Java", "JavaScript", "Python", "Kotlin", "HTML", "CSS"],
+  frontend   : ["React", "HTML/CSS", "Figma", "Canva"],
+  backend    : ["Node.js", "Express.js", "MongoDB", "PostgreSQL", "REST APIs"],
+  platform   : ["Docker", "Kubernetes", "AWS"],
+  salesforce : [
+    "Apex", "SOQL", "Triggers", "Flows", "Record Types",
+    "Permission Sets", "Profiles", "Async Apex",
+    "Sharing & security (with/without sharing)"
+  ],
+  ai_ml      : ["Generative AI", "Hugging Face Transformers", "BART", "NLP", "n8n"],
+  mobile_xr  : ["React Native", "Expo", "Capacitor", "Android/Kotlin", "Unity"],
+};
+```
 
-</div>
+<sub><i>Actively used in production, learned through formal training, or currently being explored — not uniformly "expert." Depth varies by row, on purpose.</i></sub>
 
-<br/>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,js,py,kotlin,html,css,react,nodejs,express,mongodb,postgres,docker,kubernetes,aws,git,figma,unity,androidstudio&theme=dark&perline=9" alt="Core languages, frameworks and tools"/>
+</p>
 
-## 🐍 the snake that eats my commits
+<p align="center">
+  <img src="https://img.shields.io/badge/Salesforce-00A1E0?style=flat-square&logo=salesforce&logoColor=white" alt="Salesforce"/>
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face"/>
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n"/>
+</p>
 
-<div align="center">
+<p align="center"><img src="assets/divider.svg" width="100%" height="8" alt=""/></p>
 
-<!--START_SECTION:snake-->
-<img src="https://raw.githubusercontent.com/devadityaroy/devadityaroy/output/github-contribution-grid-snake-dark.svg" alt="contribution snake animation"/>
-<!--END_SECTION:snake-->
-
-<sub>(this animates automatically once the GitHub Action below is set up — see setup notes)</sub>
-
-</div>
-
-<br/>
-
-## 📸 through the lens
-
-<div align="center">
-
-<i>Code by day, chasing golden hour by evening. A few frames I'm proud of:</i>
-
-<br/><br/>
-
-<img src="https://via.placeholder.com/280x280/0f0c29/A78BFA?text=Frame+01" width="24%"/>
-<img src="https://via.placeholder.com/280x280/302b63/A78BFA?text=Frame+02" width="24%"/>
-<img src="https://via.placeholder.com/280x280/24243e/A78BFA?text=Frame+03" width="24%"/>
-<img src="https://via.placeholder.com/280x280/0f0c29/A78BFA?text=Frame+04" width="24%"/>
-
-<br/>
-
-<sub>📷 replace these four with your actual shots — full gallery on <a href="#">Instagram</a></sub>
-
-</div>
-
-<br/>
-
-## 🚀 currently building
+## GitHub Activity
 
 <div align="center">
-
-| Project | What it does | Stack |
-|---|---|---|
-| **[project-one](#)** | one-line description of what this actually does | Apex · LWC · Agentforce |
-| **[project-two](#)** | one-line description of what this actually does | Python · LangChain · RAG |
-| **[project-three](#)** | one-line description of what this actually does | React · TypeScript |
-
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=devadityaroy&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7DD3FC&icon_color=6C5CE7&text_color=C9C9D9&ring_color=6C5CE7" alt="Devaditya's GitHub stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=devadityaroy&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7DD3FC&text_color=C9C9D9" alt="Most used languages"/>
 </div>
-
-<br/>
-
-## 🔗 connect
 
 <div align="center">
-
-<a href="https://linkedin.com/in/your-handle"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://your-portfolio-site.com"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-<a href="https://instagram.com/your-handle"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
-<a href="https://twitter.com/your-handle"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"/></a>
-
+  <img width="65%" src="https://streak-stats.demolab.com/?user=devadityaroy&theme=tokyonight&hide_border=true&background=0D1117&ring=6C5CE7&fire=00D9FF&currStreakLabel=7DD3FC" alt="Contribution streak"/>
 </div>
 
-<br/>
+<p align="center"><img src="assets/divider-warm.svg" width="100%" height="8" alt=""/></p>
 
-<div align="center">
+## Behind the Lens
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer"/>
+Outside of shipping code, Devaditya picks up a camera. Photography runs on the same instinct that makes for good engineering — framing, restraint, knowing what to leave out — and it's the other half of how he thinks about building things.
 
-<i>“Ship the thing. Then make it beautiful.”</i>
+<p align="center">
+  <a href="[PHOTOGRAPHY_URL]"><img src="https://img.shields.io/badge/Photography-View_the_work-E8A33D?style=for-the-badge" alt="Photography"/></a>
+</p>
 
-</div>
+<p align="center"><img src="assets/divider.svg" width="100%" height="8" alt=""/></p>
+
+## Connect
+
+<p align="center">
+  <a href="[www.linkedin.com/in/devaditya-roy-167215221]"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:[devaditya3578@gmail.com]"><img src="https://img.shields.io/badge/Email-6C5CE7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="[PORTFOLIO_URL]"><img src="https://img.shields.io/badge/Portfolio-0F2A52?style=for-the-badge" alt="Portfolio"/></a>
+</p>
+
+<p align="center"><sub>Building in public, one commit and one frame at a time.</sub></p>
